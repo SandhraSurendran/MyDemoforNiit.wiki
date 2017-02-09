@@ -1,0 +1,1 @@
+![Checkout](https://github.com/SandhraSurendran/MyDemoforNiit/blob/master/Wiki%20images/chekout.PNG?raw=true)
